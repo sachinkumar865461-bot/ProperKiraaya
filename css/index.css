@@ -940,3 +940,24 @@ body {
     }
 
 }
+
+/* Home Icon Styling */
+
+.nav-links .home-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 15px;
+    color: #222;
+    transition: 0.3s ease;
+}
+
+.nav-links .home-icon svg {
+    width: 24px;
+    height: 24px;
+}
+
+.nav-links .home-icon:hover {
+    color: #007bff;
+    transform: scale(1.1);
+}
